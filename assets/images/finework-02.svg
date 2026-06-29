@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="Fine-line tattoo study">
+<defs><linearGradient id="g10" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F1EFEA"/><stop offset="1" stop-color="#E9E6DF"/></linearGradient></defs>
+<rect width="900" height="1100" fill="url(#g10)"/>
+<g transform="translate(0,0)"><path d="M 401.4 1155.0 Q 255.2 1081.7 261.6 1008.3 Q 337.7 935.0 250.9 861.7 Q 293.8 788.3 248.3 715.0 Q 191.3 641.7 184.3 568.3 Q 214.7 495.0 273.7 421.7 Q 141.7 348.3 139.6 275.0 Q 112.1 201.7 136.8 128.3 " fill="none" stroke="#1F4E79" stroke-width="2.2" stroke-linecap="round" opacity="0.66"/>
+<path d="M 569.7 1155.0 Q 512.0 1070.4 476.0 985.8 Q 425.2 901.2 419.3 816.5 Q 414.4 731.9 379.7 647.3 Q 325.9 562.7 367.3 478.1 Q 364.2 393.5 471.0 308.8 Q 507.2 224.2 395.9 139.6 " fill="none" stroke="#1F4E79" stroke-width="1.8" stroke-linecap="round" opacity="0.86"/>
+<path d="M 272.3 1155.0 Q 263.7 1081.7 286.4 1008.3 Q 193.8 935.0 268.0 861.7 Q 204.7 788.3 142.7 715.0 Q 212.1 641.7 167.0 568.3 Q 245.0 495.0 266.1 421.7 Q 222.7 348.3 167.2 275.0 Q 191.4 201.7 87.8 128.3 " fill="none" stroke="#1F4E79" stroke-width="1.4" stroke-linecap="round" opacity="0.70"/>
+<path d="M 754.8 1155.0 Q 789.0 1081.7 653.9 1008.3 Q 710.9 935.0 787.4 861.7 Q 849.3 788.3 846.0 715.0 Q 773.4 641.7 829.2 568.3 Q 841.5 495.0 846.0 421.7 Q 867.2 348.3 757.0 275.0 Q 693.3 201.7 713.4 128.3 " fill="none" stroke="#1F4E79" stroke-width="1.8" stroke-linecap="round" opacity="0.62"/>
+<path d="M 551.7 1155.0 Q 630.0 1055.0 631.7 955.0 Q 598.5 855.0 625.9 755.0 Q 571.5 655.0 582.0 555.0 Q 497.0 455.0 563.2 355.0 Q 482.6 255.0 420.7 155.0 " fill="none" stroke="#1F4E79" stroke-width="1.4" stroke-linecap="round" opacity="0.71"/>
+<circle cx="559.2" cy="350.9" r="3.6" fill="#1F4E79" opacity="0.5"/>
+<circle cx="708.6" cy="565.5" r="3.8" fill="#1F4E79" opacity="0.5"/>
+<circle cx="174.5" cy="541.8" r="3.4" fill="#1F4E79" opacity="0.5"/>
+<circle cx="387.7" cy="488.7" r="3.8" fill="#1F4E79" opacity="0.5"/>
+<circle cx="474.4" cy="542.2" r="2.5" fill="#1F4E79" opacity="0.5"/>
+<circle cx="413.0" cy="910.9" r="3.2" fill="#1F4E79" opacity="0.5"/></g>
+</svg>

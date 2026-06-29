@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="Fine-line tattoo study">
+<defs><linearGradient id="g101" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F1EFEA"/><stop offset="1" stop-color="#E9E6DF"/></linearGradient></defs>
+<rect width="900" height="1100" fill="url(#g101)"/>
+<g transform="translate(0,0)"><path d="M 729.3 1155.0 Q 735.9 1081.7 846.0 1008.3 Q 926.1 935.0 836.5 861.7 Q 763.9 788.3 846.0 715.0 Q 749.7 641.7 763.8 568.3 Q 649.7 495.0 683.6 421.7 Q 701.8 348.3 622.7 275.0 Q 626.4 201.7 678.1 128.3 " fill="none" stroke="#1F4E79" stroke-width="2.2" stroke-linecap="round" opacity="0.86"/>
+<path d="M 271.4 1155.0 Q 229.3 1070.4 249.0 985.8 Q 250.6 901.2 123.1 816.5 Q 76.6 731.9 113.8 647.3 Q 134.7 562.7 54.0 478.1 Q 27.2 393.5 97.9 308.8 Q 39.7 224.2 133.8 139.6 " fill="none" stroke="#1F4E79" stroke-width="2.2" stroke-linecap="round" opacity="0.55"/>
+<path d="M 425.4 1155.0 Q 354.8 1081.7 308.7 1008.3 Q 311.3 935.0 393.9 861.7 Q 422.7 788.3 356.7 715.0 Q 319.3 641.7 316.2 568.3 Q 370.3 495.0 247.7 421.7 Q 352.8 348.3 339.7 275.0 Q 481.0 201.7 479.6 128.3 " fill="none" stroke="#1F4E79" stroke-width="2.2" stroke-linecap="round" opacity="0.62"/>
+<path d="M 685.2 1155.0 Q 630.3 1081.7 630.8 1008.3 Q 764.4 935.0 737.4 861.7 Q 832.5 788.3 792.4 715.0 Q 879.8 641.7 845.3 568.3 Q 705.5 495.0 703.0 421.7 Q 680.1 348.3 583.2 275.0 Q 565.2 201.7 448.4 128.3 " fill="none" stroke="#1F4E79" stroke-width="2.2" stroke-linecap="round" opacity="0.87"/>
+<path d="M 204.0 1155.0 Q 349.5 1055.0 326.2 955.0 Q 207.7 855.0 240.1 755.0 Q 239.4 655.0 364.7 555.0 Q 337.7 455.0 378.4 355.0 Q 424.3 255.0 515.2 155.0 " fill="none" stroke="#1F4E79" stroke-width="1.1" stroke-linecap="round" opacity="0.77"/>
+<path d="M 579.4 1155.0 Q 568.0 1070.4 568.8 985.8 Q 511.0 901.2 480.2 816.5 Q 510.4 731.9 531.8 647.3 Q 561.0 562.7 482.1 478.1 Q 533.1 393.5 418.8 308.8 Q 323.0 224.2 319.2 139.6 " fill="none" stroke="#1F4E79" stroke-width="1.8" stroke-linecap="round" opacity="0.81"/>
+<circle cx="142.6" cy="652.4" r="4.6" fill="#1F4E79" opacity="0.5"/>
+<circle cx="424.1" cy="603.4" r="4.4" fill="#1F4E79" opacity="0.5"/>
+<circle cx="285.3" cy="375.4" r="4.0" fill="#1F4E79" opacity="0.5"/>
+<circle cx="483.0" cy="577.2" r="3.0" fill="#1F4E79" opacity="0.5"/></g>
+</svg>

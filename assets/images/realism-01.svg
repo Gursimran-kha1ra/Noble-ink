@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="Fine-line tattoo study">
+<defs><linearGradient id="g31" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F1EFEA"/><stop offset="1" stop-color="#E9E6DF"/></linearGradient></defs>
+<rect width="900" height="1100" fill="url(#g31)"/>
+<g transform="translate(0,0)"><path d="M 429.2 1155.0 Q 464.2 1070.4 325.8 985.8 Q 175.9 901.2 194.2 816.5 Q 180.0 731.9 323.9 647.3 Q 280.6 562.7 334.0 478.1 Q 406.3 393.5 395.0 308.8 Q 347.7 224.2 291.2 139.6 " fill="none" stroke="#1F4E79" stroke-width="1.4" stroke-linecap="round" opacity="0.95"/>
+<path d="M 171.7 1155.0 Q 228.0 1055.0 249.5 955.0 Q 259.7 855.0 361.2 755.0 Q 378.7 655.0 315.5 555.0 Q 258.1 455.0 230.8 355.0 Q 244.6 255.0 199.7 155.0 " fill="none" stroke="#1F4E79" stroke-width="1.1" stroke-linecap="round" opacity="0.93"/>
+<path d="M 681.7 1155.0 Q 618.0 1070.4 576.5 985.8 Q 581.3 901.2 475.0 816.5 Q 465.0 731.9 560.2 647.3 Q 530.3 562.7 524.7 478.1 Q 441.2 393.5 405.5 308.8 Q 379.5 224.2 414.4 139.6 " fill="none" stroke="#1F4E79" stroke-width="1.4" stroke-linecap="round" opacity="0.74"/>
+<path d="M 288.2 1155.0 Q 353.1 1070.4 240.5 985.8 Q 277.7 901.2 210.5 816.5 Q 196.8 731.9 252.8 647.3 Q 243.0 562.7 349.6 478.1 Q 438.3 393.5 482.5 308.8 Q 559.4 224.2 619.7 139.6 " fill="none" stroke="#1F4E79" stroke-width="1.8" stroke-linecap="round" opacity="0.59"/>
+<path d="M 239.9 1155.0 Q 152.3 1081.7 203.8 1008.3 Q 216.1 935.0 335.4 861.7 Q 329.9 788.3 384.3 715.0 Q 335.8 641.7 322.3 568.3 Q 213.0 495.0 266.3 421.7 Q 353.7 348.3 364.0 275.0 Q 377.6 201.7 474.8 128.3 " fill="none" stroke="#1F4E79" stroke-width="1.1" stroke-linecap="round" opacity="0.93"/>
+<circle cx="346.2" cy="714.4" r="4.6" fill="#1F4E79" opacity="0.5"/>
+<circle cx="434.7" cy="548.6" r="4.4" fill="#1F4E79" opacity="0.5"/>
+<circle cx="310.1" cy="451.7" r="3.8" fill="#1F4E79" opacity="0.5"/>
+<circle cx="535.8" cy="194.3" r="2.3" fill="#1F4E79" opacity="0.5"/></g>
+</svg>

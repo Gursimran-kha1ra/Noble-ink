@@ -1,0 +1,61 @@
+{
+  "site": {
+    "name": "Noble Ink Tattoo",
+    "tagline": "Custom Tattoos Designed to Tell Your Story",
+    "domain": "https://nobleinktattoo.ca",
+    "language": "en-CA",
+    "themeColor": "#F8F8F6"
+  },
+  "business": {
+    "owner": "Navjot Singh",
+    "type": "TattooParlor",
+    "email": "hello@nobleinktattoo.ca",
+    "phoneDisplay": "(780) 555-0142",
+    "phoneRaw": "+17805550142",
+    "sms": "+17805550142",
+    "priceRange": "$$-$$$",
+    "address": {
+      "street": "10123 Jasper Avenue, Suite 210",
+      "city": "Edmonton",
+      "region": "AB",
+      "postalCode": "T5J 1V8",
+      "country": "CA",
+      "lat": 53.5417,
+      "lng": -113.49
+    },
+    "hours": "Tue-Sat 11:00-19:00, Sun-Mon by appointment",
+    "social": {
+      "instagram": "https://instagram.com/nobleinktattoo"
+    }
+  },
+  "brand": {
+    "colors": {
+      "paper": "#F8F8F6",
+      "white": "#FFFFFF",
+      "mist": "#F2F2F2",
+      "ink": "#202020",
+      "blue": "#1F4E79",
+      "blueDeep": "#163A5C"
+    },
+    "fonts": {
+      "display": "Fraunces",
+      "body": "Manrope"
+    }
+  },
+  "services": [
+    "Custom Tattoos", "Sleeve Design", "Fine Line", "Black & Grey",
+    "Colour Tattoos", "Portrait Tattoos", "Cover-Up Tattoos",
+    "Tattoo Consultation", "Touch-Ups"
+  ],
+  "serviceAreas": [
+    "Downtown Edmonton", "South Edmonton", "North Edmonton",
+    "Sherwood Park", "St. Albert", "Leduc", "Beaumont"
+  ],
+  "seo": {
+    "primaryKeywords": [
+      "Tattoo Artist Edmonton", "Tattoo Shop Edmonton", "Custom Tattoos Edmonton",
+      "Fine Line Tattoo Edmonton", "Black Grey Tattoo Edmonton", "Tattoo Studio Alberta"
+    ]
+  },
+  "notes": "Replace all PLACEHOLDER values (phone, email, address, domain, Instagram) with the studio's real details before launch. Search the project for '555-0142' and 'nobleinktattoo.ca' to find every occurrence."
+}

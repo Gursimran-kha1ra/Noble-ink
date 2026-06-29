@@ -1,0 +1,8 @@
+# robots.txt — Noble Ink Tattoo
+User-agent: *
+Allow: /
+
+# Block nothing public; keep build/source tooling private if uploaded
+Disallow: /build.py
+
+Sitemap: https://nobleinktattoo.ca/sitemap.xml

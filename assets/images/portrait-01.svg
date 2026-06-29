@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="Fine-line tattoo study">
+<defs><linearGradient id="g73" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F1EFEA"/><stop offset="1" stop-color="#E9E6DF"/></linearGradient></defs>
+<rect width="900" height="1100" fill="url(#g73)"/>
+<g transform="translate(0,0)"><path d="M 191.6 1155.0 Q 130.7 1070.4 210.1 985.8 Q 160.4 901.2 198.8 816.5 Q 261.7 731.9 223.8 647.3 Q 136.5 562.7 220.1 478.1 Q 196.1 393.5 225.3 308.8 Q 168.4 224.2 139.5 139.6 " fill="none" stroke="#1F4E79" stroke-width="2.2" stroke-linecap="round" opacity="0.62"/>
+<path d="M 146.3 1155.0 Q 225.4 1070.4 166.1 985.8 Q 204.4 901.2 80.4 816.5 Q 85.6 731.9 188.4 647.3 Q 188.7 562.7 290.8 478.1 Q 340.2 393.5 280.5 308.8 Q 282.2 224.2 366.4 139.6 " fill="none" stroke="#1F4E79" stroke-width="1.8" stroke-linecap="round" opacity="0.83"/>
+<path d="M 742.6 1155.0 Q 770.6 1055.0 744.0 955.0 Q 739.4 855.0 846.0 755.0 Q 846.1 655.0 825.8 555.0 Q 754.8 455.0 705.6 355.0 Q 779.8 255.0 757.3 155.0 " fill="none" stroke="#1F4E79" stroke-width="2.2" stroke-linecap="round" opacity="0.88"/>
+<path d="M 491.4 1155.0 Q 582.4 1070.4 594.5 985.8 Q 477.9 901.2 508.9 816.5 Q 479.9 731.9 483.1 647.3 Q 498.5 562.7 570.4 478.1 Q 553.0 393.5 539.5 308.8 Q 410.5 224.2 412.5 139.6 " fill="none" stroke="#1F4E79" stroke-width="1.1" stroke-linecap="round" opacity="0.88"/>
+<path d="M 483.0 1155.0 Q 463.1 1070.4 585.4 985.8 Q 596.8 901.2 560.2 816.5 Q 547.8 731.9 621.3 647.3 Q 555.0 562.7 500.6 478.1 Q 522.2 393.5 366.2 308.8 Q 430.2 224.2 443.5 139.6 " fill="none" stroke="#1F4E79" stroke-width="1.8" stroke-linecap="round" opacity="0.57"/>
+<path d="M 182.8 1155.0 Q 135.4 1081.7 122.6 1008.3 Q 203.5 935.0 229.7 861.7 Q 323.3 788.3 354.0 715.0 Q 214.8 641.7 249.3 568.3 Q 250.3 495.0 113.0 421.7 Q 189.8 348.3 173.9 275.0 Q 229.1 201.7 274.0 128.3 " fill="none" stroke="#1F4E79" stroke-width="2.2" stroke-linecap="round" opacity="0.60"/>
+<path d="M 370.4 1155.0 Q 309.7 1055.0 258.1 955.0 Q 179.6 855.0 232.8 755.0 Q 313.2 655.0 251.9 555.0 Q 213.9 455.0 186.4 355.0 Q 98.2 255.0 128.6 155.0 " fill="none" stroke="#1F4E79" stroke-width="2.2" stroke-linecap="round" opacity="0.67"/>
+<circle cx="304.8" cy="683.1" r="2.3" fill="#1F4E79" opacity="0.5"/>
+<circle cx="457.8" cy="579.2" r="4.2" fill="#1F4E79" opacity="0.5"/>
+<circle cx="370.9" cy="229.7" r="4.9" fill="#1F4E79" opacity="0.5"/></g>
+</svg>
